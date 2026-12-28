@@ -32,7 +32,7 @@ Pawtam is a small pet that lives on your desktop. It runs after your mouse, play
 
 The Mac version is not checked by Apple yet, so macOS refuses to open it at first. Only go on if you trust this page.
 
-1. Download the file, but do not double-click it.
+1. Download the file, but do not double-click it. ** Check file name should be " Pawtam-mac.tar.gz " **
 2. Open **Terminal** and paste this line. It unpacks the app into the Applications folder of your user folder and removes the "downloaded from the internet" mark from Pawtam only:
 
 ```sh
