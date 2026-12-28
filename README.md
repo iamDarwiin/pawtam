@@ -17,13 +17,13 @@ Pawtam is a small pet that lives on your desktop. It runs after your mouse, play
 
 | | File | Works on |
 |---|---|---|
-| **Windows** | **[Pawtam.exe](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe)** (3 MB) | Windows 10 and 11. Nothing to install. |
+| **Windows** | **[Pawtam.exe](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe)** (3 MB) | Windows 10 and 11 |
 | **Mac (beta)** | **[Pawtam-mac.tar.gz](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam-mac.tar.gz)** (47 MB) | Apple chip (M1 or later), macOS 14 or later. |
 
 <details><summary><b>Start it on Windows</b></summary>
 
-1. Make a folder for it inside your user folder, such as `C:\Users\you\Pawtam`, and put `Pawtam.exe` there. It keeps its settings next to itself.
-2. Open it. Windows may say that it does not know the publisher, because the program carries no paid certificate. If you trust this page, choose **More info**, then **Run anyway**.
+1. Open the downloaded `Pawtam.exe` and choose **Install**. It goes into `Program Files`, or a folder you choose, and puts a shortcut on the desktop and in the Start menu. Windows asks for permission once. You can also run it without installing; then it keeps its settings next to itself.
+2. Windows may say that it does not know the publisher, because the program carries no paid certificate. If you trust this page, choose **More info**, then **Run anyway**.
 
 </details>
 <details><summary><b>Start it on a Mac (beta)</b></summary>
@@ -81,7 +81,7 @@ On Windows, use **About > Report a problem or idea**. On either system you can a
 
 <details><summary><b>How do I remove it?</b></summary>
 
-Turn off opening at start-up in the settings, quit it, and delete its folder on Windows. On a Mac delete `~/Applications/Pawtam.app` and `~/Library/Application Support/Pawtam`.
+On Windows open **Settings > Apps > Installed apps**, find Pawtam and choose **Uninstall**. If you ran it without installing, turn off opening at start-up, quit it and delete its folder. On a Mac turn off opening at login, quit it and delete `~/Applications/Pawtam.app` and `~/Library/Application Support/Pawtam`.
 
 </details>
 <details><summary><b>Is my download the right one?</b></summary>
@@ -98,7 +98,7 @@ Pawtam คือสัตว์เลี้ยงตัวเล็กบนห�
 
 **โหลด:** [Windows 10 และ 11](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe) · [Mac ชิป Apple, macOS 14 ขึ้นไป (เบต้า)](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam-mac.tar.gz)
 
-- **Windows:** วาง `Pawtam.exe` ไว้ในโฟลเดอร์แยกภายใต้โฟลเดอร์ผู้ใช้ เช่น `C:\Users\ชื่อคุณ\Pawtam` แล้วเปิดได้เลย ถ้า Windows เตือนว่าไม่รู้จักผู้เผยแพร่ และคุณเชื่อถือหน้านี้ ให้กด **More info > Run anyway**
+- **Windows:** เปิด `Pawtam.exe` แล้วกด **ติดตั้ง** (ลงที่ `Program Files` หรือเลือกโฟลเดอร์เองได้ Windows จะถามสิทธิ์หนึ่งครั้ง) จะมี Shortcut บน Desktop และในเมนู Start ถอนได้ที่ Settings > Apps ถ้า Windows เตือนว่าไม่รู้จักผู้เผยแพร่ และคุณเชื่อถือหน้านี้ ให้กด **More info > Run anyway**
 - **Mac:** ยังไม่ผ่านการรับรองของ Apple จึงต้องเปิดครั้งแรกผ่าน Terminal ตามคำสั่งในหัวข้อ *Start it on a Mac* ด้านบน
 - มีสัตว์ 9 ตัว: แมว 4 หมา 3 แพนด้าแดง และลูกช้าง เลือกสีเองได้ทุกส่วน
 - คลิก ลาก เลื่อนล้อ หรือเขย่าเมาส์เพื่อเล่นด้วยกัน หยิบไปวางที่ไหนก็ได้
@@ -112,7 +112,7 @@ Pawtam 是住在桌面上的小宠物：追着鼠标跑，玩自己的玩具，�
 
 **下载：** [Windows 10 / 11](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe) · [Mac（Apple 芯片，macOS 14 或更高，测试版）](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam-mac.tar.gz)
 
-- **Windows：** 将 `Pawtam.exe` 放在用户文件夹下的单独文件夹中并打开。若 Windows 提示未知发布者，而您信任本页面，请选择 **更多信息 > 仍要运行**。
+- **Windows：** 打开 `Pawtam.exe` 并点击**安装**（默认安装到 `Program Files`，也可自选文件夹，Windows 会请求一次权限），桌面和开始菜单中会出现快捷方式，可在 设置 > 应用 中卸载。若 Windows 提示未知发布者，而您信任本页面，请选择 **更多信息 > 仍要运行**。
 - **Mac：** 尚未经过 Apple 公证，首次打开请使用上方 *Start it on a Mac* 中的终端命令。
 - 九只宠物：四只猫、三只狗、一只小熊猫和一头小象，每个部位都可自选颜色。
 - 打开菜单或全屏观看时会自动让开。它不会读取您输入的内容，也没有账号、广告或统计。
