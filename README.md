@@ -15,10 +15,12 @@ Pawtam is a small pet that lives on your desktop. It runs after your mouse, play
 
 ## Download
 
-| | File | Works on |
-|---|---|---|
-| **Windows** | **[Pawtam.exe](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe)** (3 MB) | Windows 10 and 11 |
-| **Mac (beta)** | **[Pawtam-mac.tar.gz](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam-mac.tar.gz)** (47 MB) | Apple chip (M1 or later), macOS 14 or later. |
+| | Latest version | File | Works on |
+|---|---|---|---|
+| **Windows** | <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2FiamDarwiin%2Fpawtam%2Freleases%2Flatest%2Fdownload%2FPawtam.txt&search=version%3D(%5B0-9.%5D%2B)&replace=%241&label=version&color=7b5bd0" alt="Latest version for Windows"> | **[Pawtam.exe](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe)** (3 MB) | Windows 10 and 11 |
+| **Mac (beta)** | <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2FiamDarwiin%2Fpawtam%2Freleases%2Flatest%2Fdownload%2FPawtam-mac.txt&search=version%3D(%5B0-9.%5D%2B)&replace=%241&label=version&color=7b5bd0" alt="Latest version for Mac"> | **[Pawtam-mac.tar.gz](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam-mac.tar.gz)** (47 MB) | Apple chip (M1 or later), macOS 14 or later |
+
+[What is new in each version](https://github.com/iamDarwiin/pawtam/releases)
 
 <details><summary><b>Start it on Windows</b></summary>
 
@@ -96,6 +98,8 @@ On Windows open **Settings > Apps > Installed apps**, find Pawtam and choose **U
 
 Pawtam คือสัตว์เลี้ยงตัวเล็กบนหน้าจอ วิ่งตามเมาส์ เล่นของเล่น งีบตอนคุณพัก และร้องดังขึ้นเมื่อคุณเพิ่มเสียง ชื่อมาจาก *paw* (อุ้งเท้า) กับคำว่า *ตาม*
 
+**รุ่นล่าสุด:** <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2FiamDarwiin%2Fpawtam%2Freleases%2Flatest%2Fdownload%2FPawtam.txt&search=version%3D(%5B0-9.%5D%2B)&replace=%241&label=Windows&color=7b5bd0" alt="รุ่นล่าสุดของ Windows"> <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2FiamDarwiin%2Fpawtam%2Freleases%2Flatest%2Fdownload%2FPawtam-mac.txt&search=version%3D(%5B0-9.%5D%2B)&replace=%241&label=Mac&color=7b5bd0" alt="รุ่นล่าสุดของ Mac"> · [มีอะไรใหม่](https://github.com/iamDarwiin/pawtam/releases)
+
 **โหลด:** [Windows 10 และ 11](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe) · [Mac ชิป Apple, macOS 14 ขึ้นไป (เบต้า)](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam-mac.tar.gz)
 
 - **Windows:** เปิด `Pawtam.exe` แล้วกด **ติดตั้ง** (ลงที่ `Program Files` หรือเลือกโฟลเดอร์เองได้ Windows จะถามสิทธิ์หนึ่งครั้ง) จะมี Shortcut บน Desktop และในเมนู Start ถอนได้ที่ Settings > Apps ถ้า Windows เตือนว่าไม่รู้จักผู้เผยแพร่ และคุณเชื่อถือหน้านี้ ให้กด **More info > Run anyway**
@@ -109,6 +113,8 @@ Pawtam คือสัตว์เลี้ยงตัวเล็กบนห�
 ## 中文
 
 Pawtam 是住在桌面上的小宠物：追着鼠标跑，玩自己的玩具，在您休息时打盹，音量调大时叫得更响。名字来自英语 *paw*（爪子）和泰语 *tam*（跟随）。
+
+**最新版本：** <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2FiamDarwiin%2Fpawtam%2Freleases%2Flatest%2Fdownload%2FPawtam.txt&search=version%3D(%5B0-9.%5D%2B)&replace=%241&label=Windows&color=7b5bd0" alt="Windows 最新版本"> <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2FiamDarwiin%2Fpawtam%2Freleases%2Flatest%2Fdownload%2FPawtam-mac.txt&search=version%3D(%5B0-9.%5D%2B)&replace=%241&label=Mac&color=7b5bd0" alt="Mac 最新版本"> · [更新内容](https://github.com/iamDarwiin/pawtam/releases)
 
 **下载：** [Windows 10 / 11](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam.exe) · [Mac（Apple 芯片，macOS 14 或更高，测试版）](https://github.com/iamDarwiin/pawtam/releases/latest/download/Pawtam-mac.tar.gz)
 
