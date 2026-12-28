@@ -1,0 +1,28 @@
+Sounds embedded in Pawtam. All are CC0 1.0 (public domain dedication: free for commercial use, no credit required).
+Licence shown on each source page was checked on 28 December 2026.
+
+  swat1  "fast simple chop 5"               dave.des         https://freesound.org/s/127197/
+  cheer  "Pop in sfx"                       Sadiquecat       https://freesound.org/s/824189/
+  roll   "Analog Bass, Sweeps, and FX-001"  CVLTIV8R         https://freesound.org/s/810485/
+  sit    "Plop!"                            Breviceps        https://freesound.org/s/447910/
+  fall   "Ceramic clack / glass hit"        SamsterBirdies   https://freesound.org/s/745291/
+  step   "Click Tick"                       malle99          https://freesound.org/s/384187/
+  ball   "Soft UI Button Click"             Jummit           https://freesound.org/s/528561/
+  tick   "Points_Tick2"                     BaggoNotes       https://freesound.org/s/721514/
+  land, star, ui                            Kenney           https://kenney.nl/assets/category:Audio
+  skid   "Boots Gravel Feet Slide 1_5"      Joao_Janz        https://freesound.org/s/504383/
+
+Animal voices (cut, cleaned, levelled and sometimes shifted in pitch). A number leads to https://freesound.org/s/NUMBER/
+  Mali (Siamese cat): cry 66518 freemaster2, purr 364893 TiesWijnen, snore 561004 KaBlazik_Samples, yawn 875658 TimmysDecals
+  Mek (Korat cat): cry 763906 Countrygirls13, purr 509524 msalvado, snore 196255 lolamadeus, yawn 875658 TimmysDecals
+  Shelby (Maine Coon): cry 634174 Tyler31898, purr 184663 howebzar (a Maine Coon), snore 196255 lolamadeus, yawn 875658 TimmysDecals
+  Suea (Bengal cat): cry 582745 itinerantmonk108, purr 640475 LucasDuff, snore 196255 lolamadeus, yawn 875658 TimmysDecals
+  Mochi (Shiba Inu): cry 535457 exe2be, panting 724909 PanFlutist, snore 560058 Isaroru, yawn 826022 qubodup
+  Long (Poodle): cry 170015 fabiopx (a poodle), panting 841349 qubodup, snore 516872 Filmscore (a poodle mix), yawn 827660 qubodup
+  Somtam (French Bulldog): cry 398885 PHetish (a French bulldog), grunts 134820 felix.blume (a French bulldog), snore 700316 daddy_z (a French bulldog), yawn 490164 jinxycat49
+  Somo (red panda): no free red panda recording was found, so a raccoon, a relative: 616622 TRP; purr 424355 Minscer, snore 196255 lolamadeus, yawn 875658 TimmysDecals
+  Tawan (elephant): trumpet and rumble 819668 ikbenraar (a zoo elephant, raised in pitch), yawn 527845 D.jones
+
+The animals, icons and pointers are drawn by the
+program itself. On Windows nothing else is bundled: the program uses only .NET Framework and the fonts already there.
+The Mac version also contains free components under the MIT License; their texts are inside the app, in Contents/Resources/licenses.

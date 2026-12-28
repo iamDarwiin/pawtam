@@ -1,0 +1,11 @@
+Pawtam
+Copyright (c) 2026 Arwin. All rights reserved.
+
+You may use this program free of charge, at home and at work, and share unchanged copies free of charge.
+You may not sell it, or publish changed versions or its characters as your own, without permission.
+The sounds listed in CREDITS.txt are CC0 and are not covered by these limits.
+
+The program is provided "as is", without warranty of any kind. To the extent the law allows, the author is not liable
+for any damage arising from its use.
+
+Windows is a trademark of Microsoft; Mac and macOS are trademarks of Apple Inc. Other product names belong to their owners. This program is not affiliated with them.
