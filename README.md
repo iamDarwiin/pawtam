@@ -56,8 +56,8 @@ Each one has its own voice and toy, several sets of colors, and you can pick any
 - **Follows you.** It walks, runs, skids to a stop, and steps aside when it covers what you point at.
 - **Plays along.** Click, drag, scroll or shake the mouse and see what happens.
 - **Can be picked up.** Put it down anywhere; after ten seconds it comes back to you.
-- **Stays out of the way.** It shrinks and moves aside for menus, and hides below the screen edge while a film or game is in full screen.
-- **Hears the volume.** Its cry grows from a small white bubble to a large red one.
+- **Stays out of the way.** It shrinks and moves aside for menus, and hides below the screen edge while a film or game is in full screen. It fades while you type, and in full screen any key makes it vanish.
+- **Hears the volume.** Its cry grows from a small white bubble to a large red one, and you can type what it says.
 - **Speaks three languages:** English, Thai and Chinese.
 - **Updates itself.** Every update is signed, and one that does not start is undone.
 
@@ -73,7 +73,7 @@ All of them can be changed.
 
 ## Privacy
 
-Pawtam reads where your mouse is and what its buttons do, the system volume, and where windows and menus are. It does not read what you type or what is inside a window. It has no accounts, ads or statistics.
+Pawtam reads where your mouse is and what its buttons do, the system volume, and where windows and menus are. It notices that a key was pressed, so that it can get out of the way, but not which one: it does not read what you type or what is inside a window. It has no accounts, ads or statistics.
 
 It goes online for two things only: to ask GitHub for a new version when it starts and once a day (this can be turned off), and, on Windows, to send a report if you write one yourself. The details are in the program under **About**.
 
@@ -107,7 +107,9 @@ Pawtam คือสัตว์เลี้ยงตัวเล็กบนห�
 - มีสัตว์ 9 ตัว: แมว 4 หมา 3 แพนด้าแดง และลูกช้าง เลือกสีเองได้ทุกส่วน
 - คลิก ลาก เลื่อนล้อ หรือเขย่าเมาส์เพื่อเล่นด้วยกัน หยิบไปวางที่ไหนก็ได้
 - หลบให้เองเมื่อเปิดเมนูหรือดูวิดีโอเต็มจอ และซ่อนทั้งตัวได้ด้วย <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>H</kbd>
-- ไม่อ่านสิ่งที่คุณพิมพ์ ไม่มีบัญชี โฆษณา หรือการเก็บสถิติ
+- จางหายตอนคุณพิมพ์ และหายไปเมื่อกดแป้นตอนจอเต็ม (ปิดได้)
+- พิมพ์คำที่อยากให้ร้องได้เอง แยกกันได้แต่ละตัว
+- รู้แค่ว่ามีการกดแป้น แต่ไม่รู้ว่าปุ่มไหน และไม่อ่านสิ่งที่คุณพิมพ์ ไม่มีบัญชี โฆษณา หรือการเก็บสถิติ
 - แจ้งปัญหาได้ที่หน้า **เกี่ยวกับ** ในโปรแกรม (Windows) หรือที่ [Issues](https://github.com/iamDarwiin/pawtam/issues)
 
 ## 中文

@@ -13,10 +13,10 @@ Licence shown on each source page was checked on 28 December 2026.
   skid   "Boots Gravel Feet Slide 1_5"      Joao_Janz        https://freesound.org/s/504383/
 
 Animal voices (cut, cleaned, levelled and sometimes shifted in pitch). A number leads to https://freesound.org/s/NUMBER/
-  Mali (Siamese cat): cry 66518 freemaster2, purr 364893 TiesWijnen, snore 561004 KaBlazik_Samples, yawn 875658 TimmysDecals
-  Mek (Korat cat): cry 763906 Countrygirls13, purr 509524 msalvado, snore 196255 lolamadeus, yawn 875658 TimmysDecals
-  Shelby (Maine Coon): cry 634174 Tyler31898, purr 184663 howebzar (a Maine Coon), snore 196255 lolamadeus, yawn 875658 TimmysDecals
-  Suea (Bengal cat): cry 582745 itinerantmonk108, purr 640475 LucasDuff, snore 196255 lolamadeus, yawn 875658 TimmysDecals
+  Mali (Siamese cat): cry 618900 ZJ-Davis, purr 364893 TiesWijnen, snore 561004 KaBlazik_Samples, yawn 875658 TimmysDecals
+  Mek (Korat cat): cry 728095 KVV_Audio, purr 509524 msalvado, snore 196255 lolamadeus, yawn 875658 TimmysDecals
+  Shelby (Maine Coon): cry 650748 Therealnoshoes, purr 184663 howebzar (a Maine Coon), snore 196255 lolamadeus, yawn 875658 TimmysDecals
+  Suea (Bengal cat): cry 156643 Yoyodaman234, purr 640475 LucasDuff, snore 196255 lolamadeus, yawn 875658 TimmysDecals
   Mochi (Shiba Inu): cry 535457 exe2be, panting 724909 PanFlutist, snore 560058 Isaroru, yawn 826022 qubodup
   Long (Poodle): cry 170015 fabiopx (a poodle), panting 841349 qubodup, snore 516872 Filmscore (a poodle mix), yawn 827660 qubodup
   Somtam (French Bulldog): cry 398885 PHetish (a French bulldog), grunts 134820 felix.blume (a French bulldog), snore 700316 daddy_z (a French bulldog), yawn 490164 jinxycat49
